@@ -1,0 +1,60 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Classic Margherita Pizza",
+      "description": "Traditional Italian pizza with fresh basil and mozzarella",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002",
+      "prepTime": "30 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Easy",
+      "servings": 4,
+      "ingredients": [
+        "2 cups all-purpose flour",
+        "1 cup warm water",
+        "2 1/4 tsp active dry yeast",
+        "Fresh mozzarella",
+        "Fresh basil leaves",
+        "Crushed tomatoes",
+        "Olive oil",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Prepare the pizza dough",
+        "Let it rise for 1 hour",
+        "Stretch the dough",
+        "Add toppings",
+        "Bake at 450°F for 12-15 minutes"
+      ],
+      "category": "Italian",
+      "isFeatured": true
+    },
+    {
+      "id": "2",
+      "title": "Chicken Stir Fry",
+      "description": "Quick and healthy Asian-inspired stir fry",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b",
+      "prepTime": "20 mins",
+      "cookTime": "10 mins",
+      "difficulty": "Medium",
+      "servings": 3,
+      "ingredients": [
+        "2 chicken breasts",
+        "Mixed vegetables",
+        "Soy sauce",
+        "Ginger",
+        "Garlic",
+        "Sesame oil"
+      ],
+      "instructions": [
+        "Cut chicken into pieces",
+        "Prepare vegetables",
+        "Heat wok or large pan",
+        "Stir fry chicken",
+        "Add vegetables and sauce"
+      ],
+      "category": "Asian",
+      "isFeatured": true
+    }
+  ]
+} 
